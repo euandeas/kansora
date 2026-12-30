@@ -18,7 +18,15 @@
     "surfaceTint": "#66A0C8",
     "error": "#D14D41",
     "warning": "#DA702C",
-    "info": "#4385BE"
+    "info": "#4385BE",
+    "success": "#879A39",
+    "errorText": "#100F0F",
+    "errorContainer": "#6C201C",
+    "errorContainerText": "#FFCABB",
+    "terminalColors": [
+      "#100F0F", "#D14D41", "#879A39", "#D0A215", "#4385BE", "#CE5D97", "#3AA99F", "#878580",
+      "#575653", "#AF3029", "#66800B", "#AD8301", "#205EA6", "#A02F6F", "#24837B", "#CECDC3"
+    ]
   },
   "light": {
     "name": "Flexoki Light",
@@ -34,11 +42,19 @@
     "surfaceContainerHighest": "#DAD8CE",
     "primary": "#205EA6",
     "secondary": "#205EA6",
-    "primaryText": "#CECDC3",
+    "primaryText": "#FFFCF0",
     "primaryContainer": "#163B66",
     "surfaceTint": "#3171B2",
     "error": "#AF3029",
     "warning": "#BC5215",
-    "info": "#205EA6"
+    "info": "#205EA6",
+    "success": "#66800B",
+    "errorText": "#FFFCF0",
+    "errorContainer": "#FFCABB",
+    "errorContainerText": "#6C201C",
+    "terminalColors": [
+      "#100F0F", "#AF3029", "#66800B", "#AD8301", "#205EA6", "#A02F6F", "#24837B", "#6F6E69",
+      "#B7B5AC", "#D14D41", "#879A39", "#D0A215", "#4385BE", "#CE5D97", "#3AA99F", "#CECDC3"
+    ]
   }
 }
