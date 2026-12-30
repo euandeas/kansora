@@ -23,6 +23,7 @@ Everything lives under `/usr`, so it can be overridden from `/etc`.
 | Boot splash | [`plymouth/themes/kansora`](../files/usr/share/plymouth/themes/kansora/kansora.plymouth) | `plymouth-set-default-theme -R spinner` |
 | Default terminal | [`niri-xdg-terminals.list`](../files/usr/share/xdg-terminal-exec/niri-xdg-terminals.list) | `~/.config/xdg-terminals.list` |
 | Icon theme (Papirus-Dark) | [`90_kansora.gschema.override`](../files/usr/share/glib-2.0/schemas/90_kansora.gschema.override) | `gsettings set org.gnome.desktop.interface icon-theme <name>`, or DMS settings |
+| Interface font (Adwaita Sans) | [`50-kansora-sans.conf`](../files/usr/share/fontconfig/conf.avail/50-kansora-sans.conf), plus `font-name` in the GNOME settings | `~/.config/fontconfig/fonts.conf` |
 | Monospace font (CommitMono Nerd Font Mono) | [`50-kansora-monospace.conf`](../files/usr/share/fontconfig/conf.avail/50-kansora-monospace.conf), plus `monospace-font-name` in the gschema override | `~/.config/fontconfig/fonts.conf`, `gsettings set org.gnome.desktop.interface monospace-font-name <font>` |
 | fastfetch layout (Fedora logo, Kansora and DMS versions) | `/etc/xdg/fastfetch/config.jsonc` from [kdots](https://github.com/euandeas/kdots) | `~/.config/fastfetch/config.jsonc` |
 | Starship prompt (bash) | [`kansora-starship.sh`](../files/etc/profile.d/kansora-starship.sh) | `export KANSORA_NO_STARSHIP=1` in `~/.bashrc`, config in `~/.config/starship.toml` |

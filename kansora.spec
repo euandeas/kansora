@@ -156,6 +156,8 @@ cp -a files-live/. %{buildroot}/
 install -d %{buildroot}%{_sysconfdir}/fonts/conf.d
 ln -s ../../..%{_datadir}/fontconfig/conf.avail/50-kansora-monospace.conf \
     %{buildroot}%{_sysconfdir}/fonts/conf.d/50-kansora-monospace.conf
+ln -s ../../..%{_datadir}/fontconfig/conf.avail/50-kansora-sans.conf \
+    %{buildroot}%{_sysconfdir}/fonts/conf.d/50-kansora-sans.conf
 
 %post
 # Every install and upgrade: point greetd at dms-greeter unless it already is.
@@ -199,6 +201,8 @@ fi
 %{_datadir}/applications/niri-mimeapps.list
 %{_datadir}/glib-2.0/schemas/90_kansora.gschema.override
 %{_datadir}/fontconfig/conf.avail/50-kansora-monospace.conf
+%{_datadir}/fontconfig/conf.avail/50-kansora-sans.conf
+%{_sysconfdir}/fonts/conf.d/50-kansora-sans.conf
 %{_sysconfdir}/fonts/conf.d/50-kansora-monospace.conf
 %config(noreplace) %{_sysconfdir}/profile.d/kansora-starship.sh
 %config(noreplace) %{_sysconfdir}/xdg/xdg-desktop-portal/niri-portals.conf

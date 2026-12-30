@@ -4,8 +4,8 @@ Description=The Kansora K above three dots, on Flexoki black.
 ModuleName=two-step
 
 [two-step]
-Font=Cantarell 12
-TitleFont=Cantarell Light 30
+Font=Adwaita Sans 12
+TitleFont=Adwaita Sans Light 30
 # watermark.png and throbber-*.png are Kansora's;
 # the password prompt images link to the spinner theme's
 ImageDir=/usr/share/plymouth/themes/kansora
