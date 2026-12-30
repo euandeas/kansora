@@ -37,7 +37,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Get the packages the check job built
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: kansora-repo
           path: _site/repo
@@ -57,7 +57,7 @@ jobs:
           } > _site/index.html
           test -f _site/repo/45/repodata/repomd.xml
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -70,4 +70,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
