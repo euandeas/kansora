@@ -191,6 +191,7 @@ fi
 %{_unitdir}/kansora-flathub.service
 %dir %{_libexecdir}/kansora
 %{_libexecdir}/kansora/setup-greetd
+%{_libexecdir}/kansora/setup-flatpak
 %{_presetdir}/80-kansora.preset
 %{_userpresetdir}/80-kansora.preset
 %{_prefix}/lib/environment.d/60-kansora.conf

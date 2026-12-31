@@ -237,6 +237,7 @@ check_lint() {
             "$kansora"/build-scripts/{build-live,build-repo,check,ci-setup} "$kansora/live/config.sh" \
             "$kansora/files/usr/bin/kansora" "$kansora/files/etc/profile.d/kansora-starship.sh" \
             "$kansora/files/usr/libexec/kansora/setup-greetd" \
+            "$kansora/files/usr/libexec/kansora/setup-flatpak" \
             "$kansora/files-live/usr/libexec/livesys/sessions.d/livesys-niri" \
             "$kdots/bin/kansora-dots" || ok=1
     else

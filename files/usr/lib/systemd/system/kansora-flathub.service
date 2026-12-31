@@ -1,15 +1,14 @@
 [Unit]
-Description=Add the Flathub remote
+Description=Add Flathub and the GTK 3 themes for flatpak apps
 Documentation=https://github.com/euandeas/kansora
-ConditionPathExists=!/var/lib/flatpak/.kansora-flathub
+ConditionPathExists=!/var/lib/flatpak/.kansora-flatpak-themes
 After=network-online.target
 Wants=network-online.target
 
 [Service]
 Type=oneshot
 RemainAfterExit=yes
-ExecStart=/usr/bin/flatpak remote-add --system --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-ExecStartPost=/usr/bin/touch /var/lib/flatpak/.kansora-flathub
+ExecStart=/usr/libexec/kansora/setup-flatpak
 Restart=on-failure
 RestartSec=30
 

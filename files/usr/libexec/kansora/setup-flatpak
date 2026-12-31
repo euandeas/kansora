@@ -1,0 +1,22 @@
+#!/usr/bin/bash
+# Add Flathub, then the GTK 3 themes DMS switches between (adw-gtk3 in light mode,
+# adw-gtk3-dark in dark). Flatpak apps can't see the ones in /usr/share/themes, and
+# flatpak only fetches the active one by itself. Run by kansora-flathub.service.
+# Each step is done once, so removing Flathub or a theme later sticks.
+set -euo pipefail
+
+state="${FLATPAK_SYSTEM_DIR:-/var/lib/flatpak}"
+
+if [[ ! -e "$state/.kansora-flathub" ]]; then
+    flatpak remote-add --system --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    touch "$state/.kansora-flathub"
+fi
+
+# Not on the live USB, where it would only use up memory
+if grep -qw rd.live.image /proc/cmdline; then exit 0; fi
+
+if flatpak remotes --system --columns=name | grep -qx flathub; then
+    flatpak install --system --noninteractive --or-update flathub \
+        org.gtk.Gtk3theme.adw-gtk3//3.22 org.gtk.Gtk3theme.adw-gtk3-dark//3.22
+fi
+touch "$state/.kansora-flatpak-themes"
